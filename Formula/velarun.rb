@@ -8,13 +8,13 @@
 class Velarun < Formula
   desc "Local-first flight deck for reviewed, CI-green pull requests (Claude & Codex)"
   homepage "https://velarun.sternnebel.com"
-  version "0.1.0"
+  version "0.1.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-darwin-arm64.tar.gz"
-      sha256 "28fd98e730d219fc2610ca289a9be37ba13077fa78b8bbca0c5c7b75e0ef48ce"
+      sha256 "89116a73a3fe6b0b613e757e667ae8c27bd18e9472135da687b4c5834f102549"
     end
   end
 
@@ -41,6 +41,6 @@ class Velarun < Formula
   end
 
   test do
-    assert_match "work-autopilot", shell_output("#{bin}/velarun --version")
+    assert_match "velarun", shell_output("#{bin}/velarun --version")
   end
 end
