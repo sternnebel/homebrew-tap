@@ -8,13 +8,13 @@
 class Velarun < Formula
   desc "Local-first flight deck for reviewed, CI-green pull requests (Claude & Codex)"
   homepage "https://velarun.sternnebel.com"
-  version "0.1.8"
+  version "0.1.9"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-darwin-arm64.tar.gz"
-      sha256 "140bc5f2c2967d195064bd8b5076ce8c1d6cf15fde1fda007e0c585b5fc2d889"
+      sha256 "99f4179694a061f24aa114745e307c4cee1056b2d8a5320c7d0f9bff3e5bb673"
     end
   end
 
