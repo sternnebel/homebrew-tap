@@ -14,18 +14,18 @@ class Velarun < Formula
   on_macos do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-darwin-arm64.tar.gz"
-      sha256 "e3e268f59fdcee76228800164bdaaece96cb154b021400d27e1779100049c8b0"
+      sha256 "0d11eaddfeef72dfdbd3138443307d8fbd67f0e93f4ac02cad4687b0f2ef33d3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-aarch64.tar.gz"
-      sha256 "c4d8f2e4a48317bb37b2b57665880c42b08c32f34199bc1ff6a03e90ecdb4cc7"
+      sha256 "ac2022685fd11fea2a2d964822e8bc7267a6cfd6a037f408d45abe1607a4d644"
     end
     on_intel do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-x86_64.tar.gz"
-      sha256 "f46439f191fb93b26b71bf0d0531fd7e522565edce8ec3dd8c3ac4fe5a941819"
+      sha256 "bb1e7cd174a6d10c943f7bbdcf0f7db3adf4c85c95bc0ebf7ebb435be6e9ce1d"
     end
   end
 
