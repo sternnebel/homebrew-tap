@@ -8,29 +8,31 @@
 class Velarun < Formula
   desc "Local-first flight deck for reviewed, CI-green pull requests (Claude & Codex)"
   homepage "https://velarun.sternnebel.com"
-  version "1.0.0"
+  version "1.0.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-darwin-arm64.tar.gz"
-      sha256 "0d11eaddfeef72dfdbd3138443307d8fbd67f0e93f4ac02cad4687b0f2ef33d3"
+      sha256 "04f8df01eb092ef1da5f17e36336ab7660c134cb8cf7437b8b3a0b150c4c0431"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-aarch64.tar.gz"
-      sha256 "ac2022685fd11fea2a2d964822e8bc7267a6cfd6a037f408d45abe1607a4d644"
+      sha256 "1d5d047919d079c4807b3cbcaeb073cf81c11990c9aa1a81bcdb4a28b9081394"
     end
     on_intel do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-x86_64.tar.gz"
-      sha256 "bb1e7cd174a6d10c943f7bbdcf0f7db3adf4c85c95bc0ebf7ebb435be6e9ce1d"
+      sha256 "673a9fb7ecdd8ccbfc7e13dacde4a7645650dac0f658b987e3d603ab9e10123c"
     end
   end
 
   depends_on "gh"
   depends_on "git"
+  depends_on "gitleaks"
+  depends_on "jq"
 
   def install
     bin.install "velarun"
@@ -40,6 +42,9 @@ class Velarun < Formula
 
   def caveats
     <<~EOS
+      Install revmux (required for automated review loops) if not already installed:
+        brew install --cask umputun/apps/revmux
+
       Run the interactive setup wizard to check CLIs and connect your first repo:
         velarun setup --interactive
 
