@@ -8,24 +8,24 @@
 class Velarun < Formula
   desc "Local-first flight deck for reviewed, CI-green pull requests (Claude & Codex)"
   homepage "https://velarun.sternnebel.com"
-  version "1.0.6"
+  version "1.1.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-darwin-arm64.tar.gz"
-      sha256 "0a20e2f1b82fd2cc57617b1bd0f38b21e0eff31a7d2b03de78447562e4a86066"
+      sha256 "8df42f5f127ec7e052863101cdc505d0e71f4421f20d5dff86666e86d9daee4c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-aarch64.tar.gz"
-      sha256 "5f19fa3a7e2f81c0e6dd972a19765c19687b380f9f62ce06d99473a827e48ed9"
+      sha256 "79c0a7d326653d4ac7f2be0117d9cec3052838893bac2b7924a91ce2600d91b0"
     end
     on_intel do
       url "https://github.com/sternnebel/velarun-releases/releases/download/v#{version}/velarun-#{version}-linux-x86_64.tar.gz"
-      sha256 "79a473ca5844571f9aa53ae06b4f5b1c73a24a363c915134e0980565d50cfe13"
+      sha256 "2b0610a6fbe37bf353913f0135e35973e39a3ca2d86d7c7a284d6a90f589d16d"
     end
   end
 
